@@ -175,6 +175,16 @@ const portfolioData = {
     },
     {
       id: "4",
+      title: "Edulag Tutoring Academy",
+      description: "A showcase website for my tutoring business",
+      details: "Built with Next.js connected to Bookit my Booking Platform it's a simple serverless UI that allows students to book lessons with me and view my services",
+      link: "https://edulag.netlify.app",
+      // github: "https://github.com/edulag",
+      images: ["assets/projects/edulag-main.png", "assets/projects/edulag-demo.png", "assets/projects/edulag-demo-2.png", "assets/projects/edulag-demo-3.png"],
+      date: "2026",
+    },
+    {
+      id: "5",
       title: "Sygond E-commerce Platform",
       description:
         "A full-stack e-commerce platform built with Next.js and Firebase for a fashion startup based in Sweden to cater for a Scandanavian audience built complete with payment and shipment intergrations",
@@ -185,7 +195,7 @@ const portfolioData = {
       date: "2026",
     },
     {
-      id: "5",
+      id: "6",
       title: "One Health Society Newsletter",
       description:
         "Newsletter website with React frontend and Java Spring Boot backend",
@@ -200,7 +210,7 @@ const portfolioData = {
       date: "2025",
     },
     {
-      id: "6",
+      id: "7",
       title: "Food Delivery Ballerina API Implimentation",
       description: "An API Built in Ballerina with Mongo DB and Docker",
       details:
@@ -210,7 +220,7 @@ const portfolioData = {
       date: "2026",
     },
     {
-      id: "7",
+      id: "8",
       title: "Self Diagnosis Medical AI Chatbot",
       description: "AI Chatbot for preliminary medical diagnosis",
       details:
@@ -225,7 +235,7 @@ const portfolioData = {
       date: "2025",
     },
     {
-      id: "8",
+      id: "9",
       title: "Yo Diet",
       description: "Kotlin App for health diet tracking",
       details: "Android App built using Jetpack Compose and SQLite database",
@@ -234,7 +244,7 @@ const portfolioData = {
       date: "2025",
     },
     {
-      id: "9",
+      id: "10",
       title: "BlogAPI",
       description: "an API I built Using Spring Boot",
       details: "Built for the One Health Society Newsletter",
@@ -243,7 +253,7 @@ const portfolioData = {
       date: "2025",
     },
     {
-      id: "10",
+      id: "11",
       title: "Stem App",
       description: "A modern website built to cater for Students in High Scool",
       details: "This project demonstrates my skills in front-end development",
@@ -257,7 +267,7 @@ const portfolioData = {
       date: "2024",
     },
     {
-      id: "11",
+      id: "12",
       title: "Java Snake Game",
       description: "Classic Snake game built with Java Swing",
       details: "Built to learn Java fundamentals and game development basics",
@@ -266,7 +276,7 @@ const portfolioData = {
       date: "2022",
     },
     {
-      id: "12",
+      id: "13",
       title: "EV Era Expedition",
       description: "A Project to Utilize EV's in the growing Namibian Economy",
       details:
